@@ -30,10 +30,11 @@ A small web app where everyone in class posts the work they made this semester (
 ## Part 2: Make it yours
 
 ### How to edit
-- In your fork on github.com, press the **`.`** key (period). A code editor opens in your browser.
-- Open `index.html`, make a change, then click the **Source Control** icon (on the left side of the editor).
-- Type a short message describing your change (for example, *"make header purple"*), then click **Commit & Push**.
-- About a minute later, refresh your live site to see the change.
+1. In your fork on github.com, click **`index.html`**.
+2. Click the **✏️ pencil** icon (top right of the file) to edit.
+3. Make your change. To replace the whole file: click in the editor, select all (**Ctrl+A** / **⌘A**), then paste.
+4. Click the green **Commit changes…** button. Type a short message describing your change (for example, *"make header purple"*), then click **Commit changes**.
+5. About a minute later, refresh your live site to see the change.
 
 Every commit is a **save point**. If you break something, you can always go back.
 
@@ -41,7 +42,7 @@ Every commit is a **save point**. If you break something, you can always go back
 1. Copy the **entire** `index.html` into the chat.
 2. Ask for **one** change at a time, e.g.
    *"Here is my web app. Add a dropdown that filters posts by kind. Give me the complete updated file."*
-3. Replace everything in `index.html` with the new version, then commit with a clear message.
+3. Edit `index.html` (pencil icon), replace everything with the new version, then commit with a clear message.
 4. Test it. If it's broken, tell the AI exactly what you see (an error message or a blank page). Or undo your change.
 
 **Rules for the AI's code:**
