@@ -46,7 +46,12 @@ Every commit is a **save point**. If you break something, you can always go back
 4. Test it. If it's broken, tell the AI exactly what you see (an error message or a blank page). Or undo your change.
 
 **Rules for the AI's code:**
-- Don't change the two `SUPABASE_` lines.
+- Don't change anything the **database depends on**. Look for comments marked `DATABASE`:
+  - the two `SUPABASE_` lines
+  - the `value="…"` of each option in *What is it?* (`story`, `song`, `image`, `data`, `other`). You *can* change the words people see, like `>Song / lyrics<`.
+  - the names `posts`, `author`, `kind`, `title`, `body`, `link`, `likes` and `like_post`
+  
+  A good sentence to add to every request: *"Don't change anything marked DATABASE."*
 - Anything a person typed must be displayed with `textContent`, **never** `innerHTML`.
 
 ### Feature menu (pick some!)
