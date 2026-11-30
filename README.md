@@ -21,7 +21,7 @@ You'll create a web app where everyone in class posts the work they made this se
    Under *Build and deployment*, set **Source: Deploy from a branch**, **Branch: `main`**, folder **`/ (root)`**, then click **Save**.
 5. **Wait about a minute**, then _refresh that Settings_ page. Your site's address appears at the top:
    `https://YOUR-USERNAME.github.io/REPO-NAME/`
-   Open it, and bookmark it.
+   Open it, and bookmark it. Enter the URL on this form [https://forms.cloud.microsoft/r/5sHyM84wrA](https://forms.cloud.microsoft/r/5sHyM84wrA).
 6. **Post something!** Add one piece of your work to the wall. Choose image or text that you've created. Song/Videos will be added later.
 
 
