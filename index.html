@@ -6,11 +6,16 @@
   <title>Leo's Class Showcase Wall</title>
   <style>
     :root {
-      --bg: #f6f3ee;
-      --card: #ffffff;
-      --ink: #1f1d1a;
-      --muted: #6f6a63;
-      --accent: #c2410c;
+      --bg: #f8f5fb;
+      --card: #fffdfd;
+      --ink: #3d3248;
+      --muted: #756b82;
+      --accent: #80639f;
+      --lavender: #e9e1f4;
+      --rose: #f6e4eb;
+      --blue: #e3edf8;
+      --mint: #e2f0e8;
+      --peach: #f8eadb;
       --radius: 14px;
       --font: system-ui, -apple-system, "Segoe UI", sans-serif;
     }
@@ -27,12 +32,54 @@
 
     header {
       max-width: 1200px;
-      margin: 0 auto;
-      padding: 3rem 1rem 1.5rem;
+      margin: 1.25rem auto .25rem;
+      padding: 2.25rem 2.5rem;
       text-align: left;
+      border-radius: 22px;
+      background: linear-gradient(125deg, #efe7f8 0%, #f8e8ef 58%, #e7f2eb 100%);
     }
-    header h1 { margin: 0; font-size: 2.6rem; }
-    header p { margin: .25rem 0 0; color: var(--muted); }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      margin: 0;
+      padding: .3rem .7rem;
+      border-radius: 999px;
+      background: rgba(255,255,255,.65);
+      color: var(--accent);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    .hero-kicker span { color: #a65d80; }
+    header h1 {
+      margin: .85rem 0 .4rem;
+      font-size: clamp(2rem, 4vw, 3.15rem);
+      line-height: 1.1;
+      letter-spacing: -.035em;
+    }
+    .title-name {
+      color: #705293;
+      background: linear-gradient(100deg, #705293, #a65d80);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-description { margin: .4rem 0 .8rem; color: var(--muted); }
+    .creator-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      margin: 0;
+      padding: .38rem .8rem;
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--accent);
+      font-size: .85rem;
+      font-weight: 600;
+    }
+    .creator-tag span { color: #a65d80; }
 
     main {
       max-width: 1200px;
@@ -47,7 +94,7 @@
       background: var(--card);
       padding: 1.25rem;
       border-radius: var(--radius);
-      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+      box-shadow: 0 1px 3px rgba(61,50,72,.08);
     }
     .form-heading { margin-bottom: .75rem; }
     .form-heading h2 { margin: 0; font-size: 1.2rem; }
@@ -69,7 +116,7 @@
     input, select, textarea {
       width: 100%;
       padding: .55rem .65rem;
-      border: 1px solid #d6d0c7;
+      border: 1px solid #ded6e8;
       border-radius: 8px;
       font: inherit;
       background: #fff;
@@ -97,12 +144,12 @@
     .form-actions button { margin-top: 0; width: auto; }
 
     button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-      outline: 3px solid #f59e0b;
+      outline: 3px solid #b796cf;
       outline-offset: 2px;
     }
 
     #status { font-size: .85rem; color: var(--muted); min-height: 1.2em; margin-top: .5rem; }
-    #status.error { color: #b91c1c; }
+    #status.error { color: #9f405d; }
 
     .showcase { min-width: 0; }
     .showcase-heading { margin-bottom: .75rem; }
@@ -116,9 +163,9 @@
       padding-bottom: .85rem;
     }
     .tab {
-      background: #fff;
+      background: var(--card);
       color: var(--ink);
-      border: 1px solid #d6d0c7;
+      border: 1px solid #ded6e8;
       padding: .45rem .85rem;
     }
     .tab[aria-selected="true"] {
@@ -126,7 +173,7 @@
       color: #fff;
       border-color: var(--accent);
     }
-    .tab:hover:not([aria-selected="true"]) { background: #f1ebe3; }
+    .tab:hover:not([aria-selected="true"]) { background: var(--rose); }
 
     #wall {
       display: grid;
@@ -137,7 +184,7 @@
       background: var(--card);
       border-radius: var(--radius);
       padding: 1rem 1.1rem;
-      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+      box-shadow: 0 1px 3px rgba(61,50,72,.08);
       display: flex;
       flex-direction: column;
       gap: .4rem;
@@ -150,9 +197,14 @@
       font-weight: 700;
       padding: .15rem .55rem;
       border-radius: 999px;
-      background: #f1ebe3;
+      background: var(--lavender);
       color: var(--muted);
     }
+    .post .kind[data-kind="story"] { background: var(--rose); color: #744f64; }
+    .post .kind[data-kind="song"] { background: var(--lavender); color: #5e4d75; }
+    .post .kind[data-kind="image"] { background: var(--blue); color: #4c627a; }
+    .post .kind[data-kind="data"] { background: var(--mint); color: #426b56; }
+    .post .kind[data-kind="other"] { background: var(--peach); color: #775b40; }
     .post h3 { margin: 0; font-size: 1.1rem; }
     .post .body { margin: 0; white-space: pre-wrap; }
     .post img {
@@ -187,7 +239,7 @@
     }
 
     @media (max-width: 600px) {
-      header { padding: 2rem 1rem 1rem; }
+      header { margin: .75rem; padding: 1.5rem; }
       header h1 { font-size: 2rem; }
       main { padding: .75rem; gap: 1.5rem; }
       form { padding: 1rem; }
@@ -200,8 +252,10 @@
 </head>
 <body>
   <header>
-    <h1>Leo's Class Showcase Wall</h1>
-    <p>Stories, songs, images and data sites made this semester.</p>
+    <p class="hero-kicker"><span aria-hidden="true">✦</span> Class gallery</p>
+    <h1><span class="title-name">Leo's</span> Class Showcase Wall</h1>
+    <p class="hero-description">Stories, songs, images and data sites made this semester.</p>
+    <p class="creator-tag"><span aria-hidden="true">✿</span> Created by Leo Lee</p>
   </header>
 
   <main>
@@ -322,6 +376,7 @@
 
       const kind = document.createElement("span");
       kind.className = "kind";
+      kind.dataset.kind = post.kind;
       kind.textContent = post.kind;
       card.append(kind);
 
